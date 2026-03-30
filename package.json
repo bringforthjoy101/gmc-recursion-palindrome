@@ -1,0 +1,9 @@
+{
+  "name": "gmc-recursion-palindrome",
+  "version": "1.0.0",
+  "description": "Recursive palindrome checker — GoMyCode MSc Checkpoint",
+  "main": "palindrome.js",
+  "scripts": { "start": "node palindrome.js" },
+  "author": "Adelugba Emmanuel Bringforthjoy",
+  "license": "MIT"
+}
